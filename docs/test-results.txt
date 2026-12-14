@@ -1,0 +1,19 @@
+test_add (test_core.TestCore.test_add) ... ok
+test_duplicate (test_core.TestCore.test_duplicate) ... ok
+test_forget (test_core.TestCore.test_forget) ... ok
+test_ignore (test_core.TestCore.test_ignore) ... ok
+test_invalid_skill (test_core.TestCore.test_invalid_skill) ... ok
+test_pending (test_core.TestCore.test_pending) ... ok
+test_persistence (test_core.TestCore.test_persistence) ... ok
+test_review (test_core.TestCore.test_review) ... ok
+test_skill (test_core.TestCore.test_skill) ... ok
+test_stale (test_core.TestCore.test_stale) ... ok
+test_stdio (test_core.TestCore.test_stdio) ... ok
+test_tools (test_core.TestCore.test_tools) ... ok
+test_update (test_core.TestCore.test_update) ... ok
+test_workspace (test_core.TestCore.test_workspace) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.265s
+
+OK

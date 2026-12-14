@@ -1,0 +1,6 @@
+local-data/
+*.sqlite*
+.env
+__pycache__/
+*.pyc
+.venv/
